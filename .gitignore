@@ -1,0 +1,4 @@
+# Identifiants PISTE : ne jamais publier
+.env
+tools/.env
+node_modules/
