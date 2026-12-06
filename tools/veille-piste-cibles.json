@@ -1,0 +1,760 @@
+{
+ "_info": "Articles reliés au calcul pour les conventions absentes de la base ouverte KALI (générés à partir de refs100.json). Ne pas modifier à la main : regénéré à chaque mise à jour de l'outil.",
+ "date": "2026-12-06",
+ "conventions": {
+  "1261": [
+   {
+    "label": "chap. III, art. 8 (indemnité de licenciement)",
+    "aid": "KALIARTI000005845451"
+   },
+   {
+    "label": "chap. XI (cadres), art. 5 (indemnités de licenciement)",
+    "aid": "KALIARTI000052844881"
+   },
+   {
+    "label": "chap. X (retraite)",
+    "aid": "KALIARTI000005845350"
+   }
+  ],
+  "1267": [
+   {
+    "label": "art. 21 (indemnité de licenciement)",
+    "aid": "KALIARTI000054802491"
+   },
+   {
+    "label": "art. 23 (indemnité de départ à la retraite)",
+    "aid": "KALIARTI000005841359"
+   },
+   {
+    "label": "art. 24 (indemnité de mise à la retraite)",
+    "aid": "KALIARTI000005841361"
+   }
+  ],
+  "1285": [
+   {
+    "label": "art. V.11 (indemnité de licenciement)",
+    "aid": "KALIARTI000020810196"
+   },
+   {
+    "label": "art. V.12 (indemnité de départ en retraite)",
+    "aid": "KALIARTI000005808026"
+   }
+  ],
+  "1286": [
+   {
+    "label": "art. 18 (indemnité de licenciement)",
+    "aid": "KALIARTI000005772846"
+   },
+   {
+    "label": "art. 19 (départ volontaire et mise à la retraite, 19.4)",
+    "aid": "KALIARTI000043765875"
+   }
+  ],
+  "1408": [
+   {
+    "label": "chap. II (ouvriers et employés), art. 8 (indemnités de licenciement)",
+    "aid": "KALIARTI000005773401"
+   },
+   {
+    "label": "chap. II, art. 10 (départ ou mise à la retraite)",
+    "aid": "KALIARTI000054810108"
+   },
+   {
+    "label": "chap. IV (techniciens et agents de maîtrise), art. 8 (indemnités de licenciement)",
+    "aid": "KALIARTI000005773424"
+   },
+   {
+    "label": "chap. IV, art. 10 (départ ou mise à la retraite)",
+    "aid": "KALIARTI000054810112"
+   },
+   {
+    "label": "chap. VI (cadres), art. 7 (indemnités de licenciement)",
+    "aid": "KALIARTI000005773448"
+   },
+   {
+    "label": "chap. VI, art. 9 (départ ou mise à la retraite)",
+    "aid": "KALIARTI000054810116"
+   }
+  ],
+  "1412": [
+   {
+    "label": "art. 9-2 (indemnité de congédiement)",
+    "aid": "KALIARTI000005842039"
+   },
+   {
+    "label": "art. 10-10 (cadres, indemnités de congédiement)",
+    "aid": "KALIARTI000020613987"
+   },
+   {
+    "label": "art. 7-1 (départ et mise à la retraite)",
+    "aid": "KALIARTI000005842024"
+   }
+  ],
+  "1431": [
+   {
+    "label": "art. 23 (indemnité de licenciement)",
+    "aid": "KALIARTI000039748553"
+   },
+   {
+    "label": "art. 24 (départ ou mise à la retraite)",
+    "aid": "KALIARTI000039748554"
+   },
+   {
+    "label": "annexe III agents de maîtrise, art. 5 (indemnité de licenciement)",
+    "aid": "KALIARTI000039748588"
+   },
+   {
+    "label": "annexe III agents de maîtrise, art. 6 (départ ou mise à la retraite)",
+    "aid": "KALIARTI000039748589"
+   },
+   {
+    "label": "annexe IV cadres, art. 5 (indemnité de licenciement)",
+    "aid": "KALIARTI000039748600"
+   },
+   {
+    "label": "annexe IV cadres, art. 6 (départ ou mise à la retraite)",
+    "aid": "KALIARTI000039748601"
+   }
+  ],
+  "1534": [
+   {
+    "label": "art. 47 (rupture du contrat)",
+    "aid": "KALIARTI000037940692"
+   },
+   {
+    "label": "art. 47.1 (indemnité de licenciement)",
+    "aid": "KALIARTI000037940693"
+   },
+   {
+    "label": "art. 47.2 (mise à la retraite)",
+    "aid": "KALIARTI000037940694"
+   },
+   {
+    "label": "art. 47.3 (départ volontaire à la retraite)",
+    "aid": "KALIARTI000037940695"
+   }
+  ],
+  "1539": [
+   {
+    "label": "art. 3.7 (indemnités de licenciement)",
+    "aid": "KALIARTI000020601391"
+   },
+   {
+    "label": "art. 3.8 (départ et mise à la retraite)",
+    "aid": "KALIARTI000005775010"
+   },
+   {
+    "label": "art. 5.14 (indemnité de licenciement, encadrement)",
+    "aid": "KALIARTI000020601393"
+   },
+   {
+    "label": "art. 5.15 (départ en retraite, encadrement)",
+    "aid": "KALIARTI000005775049"
+   }
+  ],
+  "1557": [
+   {
+    "label": "art. 80 (indemnité de licenciement)",
+    "aid": "KALIARTI000024682077"
+   },
+   {
+    "label": "art. 81 (départ en retraite)",
+    "aid": "KALIARTI000024682080"
+   },
+   {
+    "label": "avenant cadres du 11/10/1989, art. 10 (indemnité de licenciement)",
+    "aid": "KALIARTI000027033733"
+   },
+   {
+    "label": "avenant cadres du 11/10/1989, art. 11 (départ et mise à la retraite)",
+    "aid": "KALIARTI000027033736"
+   }
+  ],
+  "1619": [
+   {
+    "label": "art. 4.3 (indemnité de licenciement)",
+    "aid": "KALIARTI000005779650"
+   },
+   {
+    "label": "art. 4.4 (indemnité de départ à la retraite)",
+    "aid": "KALIARTI000005779652"
+   }
+  ],
+  "1631": [
+   {
+    "label": "art. 5 (exécution et rupture du contrat : licenciement 5.2.4, retraite 5.4)",
+    "aid": "KALIARTI000042971138"
+   }
+  ],
+  "1686": [
+   {
+    "label": "art. 36 (indemnité de licenciement)",
+    "aid": "KALIARTI000005852062"
+   },
+   {
+    "label": "art. 38 (départ et mise à la retraite)",
+    "aid": "KALIARTI000005852064"
+   },
+   {
+    "label": "avenant cadres, art. 8 (indemnité de licenciement)",
+    "aid": "KALIARTI000005852087"
+   },
+   {
+    "label": "avenant cadres, art. 9 (allocation de départ à la retraite)",
+    "aid": "KALIARTI000005852089"
+   }
+  ],
+  "1790": [
+   {
+    "label": "titre IX, art. 2 (indemnités de licenciement)",
+    "aid": "KALIARTI000005804020"
+   },
+   {
+    "label": "titre IX, art. 3 (départ à la retraite)",
+    "aid": "KALIARTI000005804021"
+   }
+  ],
+  "1875": [
+   {
+    "label": "art. 51 (indemnités de licenciement)",
+    "aid": "KALIARTI000020103059"
+   },
+   {
+    "label": "art. 52 (mise à la retraite)",
+    "aid": "KALIARTI000024579553"
+   },
+   {
+    "label": "art. 53 (départ volontaire à la retraite)",
+    "aid": "KALIARTI000024579600"
+   }
+  ],
+  "1880": [
+   {
+    "label": "art. 43 (indemnité de licenciement)",
+    "aid": "KALIARTI000021245234"
+   },
+   {
+    "label": "art. 44 (indemnité de départ à la retraite)",
+    "aid": "KALIARTI000021245236"
+   },
+   {
+    "label": "avenant cadres du 31/05/1995, art. 8 (indemnité de licenciement)",
+    "aid": "KALIARTI000021245249"
+   },
+   {
+    "label": "avenant cadres du 31/05/1995, art. 9 (départ à la retraite)",
+    "aid": "KALIARTI000005789698"
+   }
+  ],
+  "1909": [
+   {
+    "label": "art. 13 (indemnités : licenciement 13.2, fin de carrière 13.3)",
+    "aid": "KALIARTI000038366292"
+   }
+  ],
+  "1951": [
+   {
+    "label": "art. 5.5 (indemnité de licenciement)",
+    "aid": "KALIARTI000005826937"
+   },
+   {
+    "label": "art. 6.1 (indemnité de départ à la retraite)",
+    "aid": "KALIARTI000022761791"
+   },
+   {
+    "label": "art. 6.2 (indemnité de mise à la retraite)",
+    "aid": "KALIARTI000022761794"
+   }
+  ],
+  "1978": [
+   {
+    "label": "art. 6.6 (indemnité de licenciement)",
+    "aid": "KALIARTI000043234457"
+   },
+   {
+    "label": "art. 6.7 (départ et mise à la retraite)",
+    "aid": "KALIARTI000043234458"
+   }
+  ],
+  "1982": [
+   {
+    "label": "art. 16 (licenciement, indemnité : art. 16.4)",
+    "aid": "KALIARTI000005829273"
+   },
+   {
+    "label": "art. 17 (retraite : départ 17.1, mise 17.2)",
+    "aid": "KALIARTI000052016342"
+   }
+  ],
+  "2002": [
+   {
+    "label": "art. 5.4.1 (indemnité de licenciement)",
+    "aid": "KALIARTI000047043185"
+   },
+   {
+    "label": "art. 5.4.2 (départ volontaire à la retraite)",
+    "aid": "KALIARTI000047043201"
+   },
+   {
+    "label": "art. 5.4.3 (mise à la retraite)",
+    "aid": "KALIARTI000047043222"
+   },
+   {
+    "label": "annexe III (ingénieurs et cadres), art. 5 bis (départ à la retraite)",
+    "aid": "KALIARTI000052356304"
+   }
+  ],
+  "2060": [
+   {
+    "label": "art. 35 (indemnisation du licenciement)",
+    "aid": "KALIARTI000021412038"
+   },
+   {
+    "label": "art. 36 (départ 36.1 et mise à la retraite 36.2)",
+    "aid": "KALIARTI000005849477"
+   }
+  ],
+  "2128": [
+   {
+    "label": "art. 14.2 (départ et mise à la retraite)",
+    "aid": "KALIARTI000023163830"
+   },
+   {
+    "label": "art. 16.2 (indemnité de licenciement)",
+    "aid": "KALIARTI000023163833"
+   }
+  ],
+  "2149": [
+   {
+    "label": "art. 2.22 (indemnité de licenciement)",
+    "aid": "KALIARTI000039179358"
+   },
+   {
+    "label": "art. 2.24.1 (départ volontaire à la retraite)",
+    "aid": "KALIARTI000039179361"
+   },
+   {
+    "label": "art. 2.24.2 (mise à la retraite)",
+    "aid": "KALIARTI000039179363"
+   }
+  ],
+  "2150": [
+   {
+    "label": "art. 33 (départ et mise à la retraite)",
+    "aid": "KALIARTI000035831611"
+   },
+   {
+    "label": "art. 34 (indemnité de licenciement)",
+    "aid": "KALIARTI000035831617"
+   }
+  ],
+  "2156": [
+   {
+    "label": "art. 6-1 (ancienneté)",
+    "aid": "KALIARTI000005784538"
+   },
+   {
+    "label": "art. 10-4 (indemnité de licenciement)",
+    "aid": "KALIARTI000005785122"
+   },
+   {
+    "label": "art. 10-5 (départ volontaire à la retraite)",
+    "aid": "KALIARTI000005785131"
+   },
+   {
+    "label": "art. 10-6 (mise à la retraite)",
+    "aid": "KALIARTI000005785142"
+   }
+  ],
+  "2198": [
+   {
+    "label": "avenant « Ouvriers et employés », art. 16 (indemnité de licenciement)",
+    "aid": "KALIARTI000050829281"
+   },
+   {
+    "label": "avenant « Ouvriers et employés », art. 17 (départ à la retraite)",
+    "aid": "KALIARTI000047795000"
+   },
+   {
+    "label": "avenant « Agents de maîtrise et techniciens », art. 14 (indemnité de licenciement)",
+    "aid": "KALIARTI000005832352"
+   },
+   {
+    "label": "avenant « Agents de maîtrise et techniciens », art. 15 (départ à la retraite)",
+    "aid": "KALIARTI000005832353"
+   },
+   {
+    "label": "avenant « Cadres », art. 15 (indemnité de licenciement)",
+    "aid": "KALIARTI000005832329"
+   },
+   {
+    "label": "avenant « Cadres », art. 16 (départ à la retraite)",
+    "aid": "KALIARTI000005832330"
+   }
+  ],
+  "2205": [
+   {
+    "label": "art. 12 de la version actualisée du 16/12/2021 (licenciement, art. 12.4)",
+    "aid": "KALIARTI000049743099"
+   },
+   {
+    "label": "art. 13 de la version actualisée du 16/12/2021 (départ 13.1, mise à la retraite 13.2)",
+    "aid": "KALIARTI000045808188"
+   }
+  ],
+  "2219": [
+   {
+    "label": "art. 21 (démission, licenciement et préavis)",
+    "aid": "KALIARTI000021135323"
+   },
+   {
+    "label": "art. 32 (départ en retraite)",
+    "aid": "KALIARTI000021135357"
+   }
+  ],
+  "2247": [
+   {
+    "label": "art. 37 (licenciement)",
+    "aid": "KALIARTI000054307882"
+   },
+   {
+    "label": "art. 39 (retraite)",
+    "aid": "KALIARTI000054307885"
+   }
+  ],
+  "2332": [
+   {
+    "label": "art. IV.3 (indemnités de licenciement)",
+    "aid": "KALIARTI000053627910"
+   },
+   {
+    "label": "art. XIV.1.2 (allocation de fin de carrière)",
+    "aid": "KALIARTI000053628155"
+   }
+  ],
+  "2335": [
+   {
+    "label": "art. 47 (indemnité de licenciement)",
+    "aid": "KALIARTI000042162532"
+   },
+   {
+    "label": "art. 49 (départ et mise à la retraite)",
+    "aid": "KALIARTI000042162544"
+   }
+  ],
+  "3013": [
+   {
+    "label": "art. 29 (indemnité de licenciement)",
+    "aid": "KALIARTI000027181000"
+   },
+   {
+    "label": "art. 31 (départ volontaire à la retraite)",
+    "aid": "KALIARTI000027181003"
+   }
+  ],
+  "3032": [
+   {
+    "label": "art. 8 (rupture du contrat de travail : licenciement, départ et mise à la retraite)",
+    "aid": "KALIARTI000050340242"
+   }
+  ],
+  "3090": [
+   {
+    "label": "art. 7.8 (indemnité de licenciement)",
+    "aid": "KALIARTI000041637772"
+   },
+   {
+    "label": "art. 7.9 (départ et mise à la retraite)",
+    "aid": "KALIARTI000041637770"
+   }
+  ],
+  "3109": [
+   {
+    "label": "art. 4.10 (ancienneté)",
+    "aid": "KALIARTI000046525899"
+   },
+   {
+    "label": "art. 4.12 (indemnité de licenciement)",
+    "aid": "KALIARTI000046524755"
+   },
+   {
+    "label": "art. 4.12.3",
+    "aid": "KALIARTI000046524777"
+   },
+   {
+    "label": "art. 4.13 (départ et mise à la retraite)",
+    "aid": "KALIARTI000046525948"
+   }
+  ],
+  "3168": [
+   {
+    "label": "art. 38 (indemnité de licenciement)",
+    "aid": "KALIARTI000027751288"
+   },
+   {
+    "label": "art. 40 (départ volontaire à la retraite)",
+    "aid": "KALIARTI000027751292"
+   },
+   {
+    "label": "art. 58 (cadres, départ à la retraite)",
+    "aid": "KALIARTI000027751322"
+   }
+  ],
+  "3212": [
+   {
+    "label": "art. 7.5 (indemnité de licenciement)",
+    "aid": "KALIARTI000032426836"
+   },
+   {
+    "label": "art. 7.7 (indemnité de mise à la retraite)",
+    "aid": "KALIARTI000032426914"
+   },
+   {
+    "label": "art. 7.10 (départ à la retraite)",
+    "aid": "KALIARTI000032426918"
+   }
+  ],
+  "3216": [
+   {
+    "label": "art. 2.6.1.5 (indemnité de licenciement, ouvriers, employés et agents de maîtrise)",
+    "aid": "KALIARTI000045361047"
+   },
+   {
+    "label": "art. 2.7.2 (départ à la retraite, ouvriers, employés et agents de maîtrise)",
+    "aid": "KALIARTI000045361041"
+   },
+   {
+    "label": "art. 3.8 (indemnité de licenciement, cadres)",
+    "aid": "KALIARTI000045361045"
+   },
+   {
+    "label": "art. 3.9.2 (départ à la retraite, cadres)",
+    "aid": "KALIARTI000045361035"
+   }
+  ],
+  "3237": [
+   {
+    "label": "art. 23 (indemnité de licenciement)",
+    "aid": "KALIARTI000043562411"
+   },
+   {
+    "label": "art. 25.4 (départ et mise à la retraite)",
+    "aid": "KALIARTI000043562419"
+   }
+  ],
+  "3251": [
+   {
+    "label": "art. 28 (indemnité de licenciement)",
+    "aid": "KALIARTI000052455716"
+   },
+   {
+    "label": "art. 30 (départ volontaire à la retraite)",
+    "aid": "KALIARTI000048974519"
+   },
+   {
+    "label": "art. 33 (mise à la retraite, 33.3)",
+    "aid": "KALIARTI000048974522"
+   }
+  ],
+  "3253": [
+   {
+    "label": "art. 26 (rupture : indemnité de licenciement, art. 26.4)",
+    "aid": "KALIARTI000050220140"
+   },
+   {
+    "label": "art. 27 (fin de carrière : départ et mise à la retraite, art. 27.3)",
+    "aid": "KALIARTI000050220149"
+   }
+  ],
+  "3254": [
+   {
+    "label": "art. 60 (indemnité de licenciement)",
+    "aid": "KALIARTI000050700391"
+   },
+   {
+    "label": "art. 86 (départ volontaire à la retraite, boucherie)",
+    "aid": "KALIARTI000050700457"
+   },
+   {
+    "label": "art. 107 (départ volontaire à la retraite, poissonnerie)",
+    "aid": "KALIARTI000050700493"
+   }
+  ],
+  "7018": [
+   {
+    "label": "ouvriers et employés, art. 10 (indemnité de licenciement)",
+    "aid": "KALIARTI000042201346"
+   },
+   {
+    "label": "ouvriers et employés, art. 12 (départ en retraite)",
+    "aid": "KALIARTI000054490395"
+   },
+   {
+    "label": "ouvriers et employés, art. 13 (mise à la retraite)",
+    "aid": "KALIARTI000027909433"
+   },
+   {
+    "label": "techniciens et agents de maîtrise, art. 9 (indemnité de licenciement)",
+    "aid": "KALIARTI000042201344"
+   },
+   {
+    "label": "techniciens et agents de maîtrise, art. 11 (départ en retraite)",
+    "aid": "KALIARTI000054490397"
+   },
+   {
+    "label": "techniciens et agents de maîtrise, art. 12 (mise à la retraite)",
+    "aid": "KALIARTI000027909447"
+   }
+  ],
+  "7024": [
+   {
+    "label": "art. 9.2 (indemnité de licenciement)",
+    "aid": "KALIARTI000042949951"
+   },
+   {
+    "label": "art. 9.3 (départ et mise à la retraite)",
+    "aid": "KALIARTI000042949953"
+   }
+  ],
+  "7025": [
+   {
+    "label": "art. 57 (indemnité de licenciement)",
+    "aid": "KALIARTI000043075345"
+   },
+   {
+    "label": "art. 58 (départ et mise à la retraite)",
+    "aid": "KALIARTI000043075346"
+   }
+  ],
+  "0045": [
+   {
+    "label": "avenant ouvriers, art. 17 (indemnité de licenciement)",
+    "aid": "KALIARTI000029466565"
+   },
+   {
+    "label": "avenant ouvriers, art. 18 (départ à la retraite)",
+    "aid": "KALIARTI000029466561"
+   },
+   {
+    "label": "avenant collaborateurs, art. 18 (indemnité de licenciement)",
+    "aid": "KALIARTI000029466649"
+   },
+   {
+    "label": "avenant collaborateurs, art. 19 (retraite)",
+    "aid": "KALIARTI000029466645"
+   },
+   {
+    "label": "avenant ingénieurs et cadres, art. 14 (indemnité de licenciement)",
+    "aid": "KALIARTI000029466743"
+   },
+   {
+    "label": "avenant ingénieurs et cadres, art. 15 (retraite)",
+    "aid": "KALIARTI000029466739"
+   }
+  ],
+  "0112": [
+   {
+    "label": "art. 5.5 (définition de l'ancienneté)",
+    "aid": "KALIARTI000005789604"
+   },
+   {
+    "label": "art. 15.5 (indemnité de licenciement)",
+    "aid": "KALIARTI000005789690"
+   },
+   {
+    "label": "art. 16.2 (allocation de fin de carrière)",
+    "aid": "KALIARTI000005789695"
+   }
+  ],
+  "0478": [
+   {
+    "label": "art. 40 (indemnité de licenciement)",
+    "aid": "KALIARTI000031531222"
+   },
+   {
+    "label": "livre II (cadres), art. 4 (indemnité de licenciement)",
+    "aid": "KALIARTI000031531250"
+   },
+   {
+    "label": "art. 42 (retraite)",
+    "aid": "KALIARTI000050800011"
+   }
+  ],
+  "0493": [
+   {
+    "label": "art. III.23 (indemnité de licenciement, en vigueur non étendu : minimum légal appliqué)",
+    "aid": "KALIARTI000028201202"
+   },
+   {
+    "label": "art. III.24 (départ ou mise à la retraite, avenant du 15/11/2016)",
+    "aid": "KALIARTI000034881656"
+   }
+  ],
+  "0637": [
+   {
+    "label": "art. 79 (indemnité de licenciement)",
+    "aid": "KALIARTI000036801967"
+   },
+   {
+    "label": "art. 80 (indemnité de départ et de mise à la retraite)",
+    "aid": "KALIARTI000043829534"
+   }
+  ],
+  "0759": [
+   {
+    "label": "art. 223.2 (indemnité de licenciement)",
+    "aid": "KALIARTI000005816219"
+   },
+   {
+    "label": "art. 223.4 (agents âgés, cas particulier)",
+    "aid": "KALIARTI000005816222"
+   },
+   {
+    "label": "art. 224.2 (indemnité de départ en retraite)",
+    "aid": "KALIARTI000020049139"
+   },
+   {
+    "label": "art. 224.1.2 (mise à la retraite)",
+    "aid": "KALIARTI000020975733"
+   }
+  ],
+  "0804": [
+   {
+    "label": "art. 13 (indemnité conventionnelle de rupture)",
+    "aid": "KALIARTI000005813112"
+   },
+   {
+    "label": "art. 14 (indemnité spéciale de rupture)",
+    "aid": "KALIARTI000005813113"
+   },
+   {
+    "label": "art. 15 (indemnité de départ à la retraite)",
+    "aid": "KALIARTI000005813114"
+   },
+   {
+    "label": "art. 16 (indemnité spéciale de mise à la retraite)",
+    "aid": "KALIARTI000005813115"
+   }
+  ],
+  "0953": [
+   {
+    "label": "art. 15 (indemnité de licenciement)",
+    "aid": "KALIARTI000054941074"
+   },
+   {
+    "label": "art. 28.1 (départ à l'initiative du salarié)",
+    "aid": "KALIARTI000017886304"
+   },
+   {
+    "label": "art. 28.2 (mise à la retraite)",
+    "aid": "KALIARTI000017886468"
+   }
+  ],
+  "0959": [
+   {
+    "label": "art. 21 (rupture du contrat : licenciement 21 d, départ à la retraite 21 e)",
+    "aid": "KALIARTI000038102841"
+   }
+  ]
+ }
+}
