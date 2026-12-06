@@ -1,0 +1,66 @@
+# Veille des textes par l'API Légifrance (PISTE) : conventions absentes de la base ouverte KALI.
+# Lancement automatique le 1er de chaque mois (et à la demande depuis l'onglet Actions).
+# Identifiants : secrets du dépôt PISTE_CLIENT_ID et PISTE_CLIENT_SECRET (Settings > Secrets and variables > Actions).
+# Le calcul de l'outil n'est jamais modifié : le rapport est déposé dans veille/ et, s'il y a des alertes, un ticket est ouvert.
+name: Veille Légifrance (PISTE)
+
+on:
+  schedule:
+    - cron: '17 5 1 * *'        # le 1er du mois vers 6 h (heure de Paris)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "controle (par défaut), init (recréer la référence) ou test (connexion seule)"
+        required: false
+        default: controle
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: veille-piste
+  cancel-in-progress: false
+
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Contrôle des articles
+        id: veille
+        env:
+          PISTE_CLIENT_ID: ${{ secrets.PISTE_CLIENT_ID }}
+          PISTE_CLIENT_SECRET: ${{ secrets.PISTE_CLIENT_SECRET }}
+        run: |
+          case "${{ github.event.inputs.mode }}" in
+            init) node tools/veille-piste.js --init ;;
+            test) node tools/veille-piste.js --test ;;
+            *)    node tools/veille-piste.js ;;
+          esac
+
+      - name: Enregistrer le rapport dans le dépôt
+        if: github.event.inputs.mode != 'test'
+        run: |
+          git config user.name "veille-legifrance[bot]"
+          git config user.email "veille-legifrance@users.noreply.github.com"
+          git add veille/
+          if git diff --cached --quiet; then echo "Rien à enregistrer."; else
+            git commit -m "Veille Légifrance du $(date -u +%d/%m/%Y) : ${{ steps.veille.outputs.alertes }} alerte(s)"
+            git push
+          fi
+
+      - name: Ouvrir un ticket s'il y a des alertes
+        if: steps.veille.outputs.alertes != '' && steps.veille.outputs.alertes != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create \
+            --title "Veille Légifrance : ${{ steps.veille.outputs.alertes }} article(s) à relire ($(date -u +%d/%m/%Y))" \
+            --body-file veille/piste-rapport.md
