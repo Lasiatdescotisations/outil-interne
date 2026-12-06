@@ -1,0 +1,11 @@
+{
+ "date": "2026-12-06",
+ "reference": "2026-12-06",
+ "source": "API Légifrance (PISTE)",
+ "conventions": 55,
+ "articles": 161,
+ "controles": 161,
+ "alertes": [],
+ "erreurs": [],
+ "init": true
+}
