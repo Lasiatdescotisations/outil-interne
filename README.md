@@ -2,8 +2,6 @@
 
 Un outil gratuit et libre pour **calculer, et surtout comprendre**, les indemnités de rupture du contrat de travail selon la loi et les conventions collectives.
 
-**Essayer l'outil : <https://lasiatdescotisations.github.io/outil-interne/>**
-
 ## Ce que fait l'outil
 
 - Motifs : rupture conventionnelle, licenciement pour motif personnel, licenciement pour motif économique (avec CSP), inaptitude, mise à la retraite, départ volontaire à la retraite.
@@ -25,15 +23,6 @@ Les données de la fiche restent dans le navigateur : l'outil fonctionne sans se
 Le livre blanc complet est dans [`docs/livre-blanc.md`](docs/livre-blanc.md) et dans l'onglet Paramètres de l'outil.
 
 > **Avertissement.** Les résultats sont indicatifs. Cet outil est une aide au calcul, pas une consultation juridique. Les textes (lois, conventions collectives) sont nombreux, complexes et parfois ambigus : en cas de doute, consultez le texte officiel ou un professionnel du droit social.
-
-## Organisation du dépôt
-
-| Chemin | Contenu |
-| --- | --- |
-| `index.html` | L'outil complet, en un seul fichier (généré à partir de `src/`). |
-| `src/` | Les sources : moteur de calcul (`engine.js`), tests (`tests.js`, `run-tests.js`), exports, aide, modèle de page (`template.html`), script de construction (`build.py`). |
-| `docs/` | Livre blanc, méthode de recoupement, règles Firestore de la messagerie. |
-| `LICENSE` | Licence GNU AGPL v3. |
 
 ## Construire et tester
 
@@ -62,9 +51,6 @@ Chaque convention suit le même cycle : lecture du texte, modélisation, recoupe
 
 La messagerie utilise Firebase (Authentication et Firestore). La configuration web présente dans le code est publique par conception : la sécurité repose sur les règles Firestore, données dans [`docs/firestore.rules`](docs/firestore.rules). Pour réutiliser l'outil avec votre propre projet Firebase, remplacez la configuration dans `src/retours.js`. Sans configuration, la messagerie est désactivée.
 
-## Soutenir le projet
-
-Le soutien est volontaire et ne donne accès à aucune fonction supplémentaire : <https://fr.tipeee.com/calcul-indemnites/>
 
 ## Licence
 
